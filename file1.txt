@@ -4,3 +4,4 @@
 
 Remote line for practice 4
 Add line
+Practice 7: Git GUI workflow by Daniil ejikov
